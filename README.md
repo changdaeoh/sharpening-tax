@@ -1,5 +1,7 @@
 # Sharpening Tax in Post-Training
 
+<p align="center"><b>ICLR 2027</b></p>
+
 <p align="center">
   <a href="https://changdaeoh.github.io/">Changdae Oh</a><sup>1,2,*</sup>,
   <a href="https://vickizeng.com/">Qi Zeng</a><sup>1</sup>,
@@ -19,6 +21,7 @@
 </p>
 <p align="center">
   <a href="https://changdaeoh.github.io/sharpening-tax/"><img src="https://img.shields.io/badge/Project-page-2a9d8f.svg" alt="Project page"></a>
+  <a href="https://openreview.net/forum?id=bEYxPWtTNk"><img src="https://img.shields.io/badge/ICLR-2027-8c1b13.svg" alt="ICLR 2027"></a>
   <a href="https://arxiv.org/abs/2610.01509"><img src="https://img.shields.io/badge/arXiv-2610.01509-b31b1b.svg" alt="arXiv"></a>
   <a href="https://x.com/Changdae_Oh/status/2105852436602626399"><img src="https://img.shields.io/badge/Twitter-thread-1DA1F2.svg?logo=x&logoColor=white" alt="Twitter"></a>
 </p>
@@ -40,6 +43,11 @@ WebShop and ACEBench), with 128 rollouts per task.
 - **PTGS.** Posterior-tempered group sampling sets each prompt's rollout temperature from a
   Bayesian estimate of its difficulty. Applied during RL training, it pays a smaller tax than
   the fixed-temperature baseline while also improving single-shot accuracy.
+
+## News
+
+- **2026-12-17** — Sharpening Tax is accepted to [ICLR 2027](https://openreview.net/forum?id=bEYxPWtTNk)! 🎉
+- **2026-10-01** — Paper on [arXiv](https://arxiv.org/abs/2610.01509) and code released.
 
 ## Getting started
 
@@ -84,12 +92,12 @@ and [`ptgs`](ptgs/) for adding PTGS to an RL trainer.
 If you find our work helpful, we would appreciate it if you could cite our paper:
 
 ```bibtex
-@article{oh2026sharpening,
-  title   = {Sharpening Tax in Post-Training},
-  author  = {Oh, Changdae and Zeng, Qi and Qi, Qi and Zhmoginov, Andrey and Lei, Deren and
-             He, Yun and Phan, Hoang and Kang, Hangoo and Mirhoseini, Azalia and Li, Sharon},
-  journal = {arXiv preprint arXiv:2610.01509},
-  year    = {2026}
+@inproceedings{oh2027sharpening,
+  title     = {Sharpening Tax in Post-Training},
+  author    = {Oh, Changdae and Zeng, Qi and Qi, Qi and Zhmoginov, Andrey and Lei, Deren and
+               He, Yun and Phan, Hoang and Kang, Hangoo and Mirhoseini, Azalia and Li, Sharon},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
 }
 ```
 

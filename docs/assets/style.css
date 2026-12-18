@@ -45,6 +45,10 @@ h1{font-size:clamp(46px,5.4vw,68px);line-height:1.04;letter-spacing:-2.8px}
 h1>span{color:var(--blue)}
 .hero-deck>.blue{color:var(--blue-ink)}
 .hero-deck{margin-top:20px;font-size:21px;letter-spacing:-.4px}
+.venue{margin-top:20px}
+.venue a{display:inline-flex;align-items:center;min-height:32px;padding:4px 20px;border-radius:999px;background:var(--blue);color:#fff;font-family:var(--display-font);font-size:15px;letter-spacing:.2px;transition:background .2s}
+.venue strong{font-weight:700}
+.venue a:hover,.venue a:focus-visible{background:var(--blue-ink);color:#fff}
 .authors{max-width:860px;margin:25px auto 0;font-size:13px;line-height:2}
 .authors>span{display:inline-block;margin-inline:7px;white-space:nowrap}
 .authors a{text-decoration:underline;text-decoration-color:#d6dbe1;text-decoration-thickness:1px;text-underline-offset:3px}
@@ -307,3 +311,5 @@ pre{font-family:var(--body-font);font-size:11px;line-height:1.7;overflow-x:auto;
 @media(max-width:580px){.affiliation-logos{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;gap:17px 30px;margin-top:20px}.affiliation-logos>a{justify-content:center;min-height:42px}.affiliation-logos sup{margin-top:7px;font-size:8px}.affiliation-meta img{width:98px}.affiliation-unit{font-size:7px}.affiliation-nyu img{width:92px}.work-note{font-size:8px;margin-top:15px}.sharpening-sketch{max-width:370px;margin-top:14px}.observation-summary{gap:18px}.observation-summary>p{font-size:12px}.monkey-sketch{flex-basis:106px;width:106px}.correspondence{flex-direction:column;gap:9px;padding-block:7px 20px}.correspondence address{gap:12px 25px}.correspondence address>span>span{font-size:10px}}
 @media(max-width:360px){.observation-summary{gap:12px}.monkey-sketch{flex-basis:87px;width:87px}}
 @media(max-width:580px){.hero-links{gap:10px}.hero-links>.button{flex:1;min-width:0;max-width:120px;gap:12px;padding-inline:12px}.hero-links>.text-link{flex-basis:100%;margin-top:4px}}
+@media(max-width:760px){.venue{margin-top:16px}.venue a{font-size:14px;min-height:30px;padding-inline:18px}}
+@media(max-width:580px){.venue{margin-top:14px}.venue a{font-size:13px;min-height:28px;padding-inline:16px}}
