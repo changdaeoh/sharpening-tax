@@ -1,7 +1,5 @@
 # Sharpening Tax in Post-Training
 
-<p align="center"><b>ICLR 2027</b></p>
-
 <p align="center">
   <a href="https://changdaeoh.github.io/">Changdae Oh</a><sup>1,2,*</sup>,
   <a href="https://vickizeng.com/">Qi Zeng</a><sup>1</sup>,
